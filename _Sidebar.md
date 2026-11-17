@@ -8,6 +8,7 @@
 **Reference**
 - [[Checks|Checks]]
 - [[Notifications|Notifications]]
+- [[AI copilot|AI-copilot]]
 - [[Operations|Operations]]
 - [[Login and security|Login-and-security]]
 

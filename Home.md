@@ -10,6 +10,7 @@ This wiki is generated from the [handbook](https://github.com/roberteinsle/netwo
 ## Reference
 - [[Checks|Checks]]
 - [[Notifications|Notifications]]
+- [[AI copilot|AI-copilot]]
 - [[Operations|Operations]]
 - [[Login and security|Login-and-security]]
 
