@@ -13,7 +13,7 @@ network-tools (the backend is called **Network-Tools**) ships as a ready-made Do
 
 1. Every push to `main` builds `ghcr.io/roberteinsle/network-tools:latest` via GitHub Actions. Tagged versions are published as well.
 2. In Coolify, create a **PostgreSQL** database as its own resource and enable backups there.
-3. Create a **Docker Compose (Empty)** resource and paste [`deploy/docker-compose.coolify.yml`](https://github.com/roberteinsle/network-tools/blob/main/deploy/docker-compose.coolify.yml).
+3. Create a **Docker Compose (Empty)** resource and paste [`deploy/docker-compose.coolify.yml`](https://github.com/roberteinsle/network-tools/blob/main/deploy\docker-compose.coolify.yml).
 4. Set the variables (see [Configuration](Configuration)): `APP_KEY`, `APP_URL`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`.
 5. On the `app` service, enter your domain with port `8080` and deploy.
 6. Open the terminal of the `app` container in Coolify and create the first user (see [First steps](#first-steps)).
